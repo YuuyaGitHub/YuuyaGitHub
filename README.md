@@ -2,14 +2,22 @@
 <p align="center">
 <img src="YuuyaGitHubLogo.png" alt="Yuuya GitHub Logo" title="Welcome to Yuuya's GitHub!" width="500"/>
 </p>
-<sup><sub><sup><p align="center">The logo above is intentionally grey so that it is easy to see in both light and dark modes.</p></sub></sup></sub>
+<sup><p align="center">The logo above is intentionally grey so that it is easy to see in both light and dark modes.</p></sub>
+
 <hr>
 
 I'm Yuuya, I'm particularly good at C#, and I'm Japanese.  
 I publish various programs here.
 
-I don't do much programming these days.
-  
+<hr>
+
+![](https://komarev.com/ghpvc/?username=YuuyaGitHub&style=for-the-badge)
+
+[![My Skills](https://skillicons.dev/icons?i=arch,bash,bsd,cs,css,debian,discord,dotnet,github,gmail,html,linux,md,mint,powershell,twitter,visualstudio,windows)](https://skillicons.dev)
+
+[![](https://github-stats-extended.vercel.app/api?username=YuuyaGitHub)](https://github.com/stats-organization/github-stats-extended)  
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=YuuyaGitHub&langs_count=4&theme=light_github)](https://github-stats-extended.vercel.app/api/top-langs?username=YuuyaGitHub&langs_count=4&theme=light_github)
+
 <!--
 **YuuyaGitHub/YuuyaGitHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
