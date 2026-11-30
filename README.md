@@ -2,12 +2,6 @@
 <p align="center">
 <img src="YuuyaGitHubLogo.png" alt="Yuuya GitHub Logo" title="Welcome to Yuuya's GitHub!" width="500"/>
 </p>
-<sup><p align="center">The logo above is intentionally grey so that it is easy to see in both light and dark modes.</p></sub>
-
-<hr>
-
-I'm Yuuya, I'm particularly good at C#, and I'm Japanese.  
-I publish various programs here.
 
 <hr>
 
