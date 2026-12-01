@@ -3,7 +3,20 @@
 <img src="YuuyaGitHubLogo.png" alt="Yuuya GitHub Logo" title="Welcome to Yuuya's GitHub!" width="500"/>
 </p>
 
-<hr>
+<hr/>
+
+I create a variety of programs, ranging from those that are completely useless to those that might actually be useful.
+
+## About Me
+|      Item     | Content   |
+|      ---      |     ---   |
+|      Name     |   Yuuya   |
+|     Country   |   Japan   |
+| Things I like | PC, Games |
+
+More detailed information can be found on [Yuuya's Home Page](https://yuuyagithub.github.io/about-me).
+
+<hr/>
 
 ![](https://komarev.com/ghpvc/?username=YuuyaGitHub&style=for-the-badge)
 
